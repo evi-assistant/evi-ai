@@ -82,7 +82,7 @@ mcp = [
     # and 2.3.0. The SDK changes APIs in minor releases, so the ceiling is the
     # next untested minor, NOT <3: raise it in a PR, where the matrix tests the
     # new release before a fresh `pip install evi-assistant[mcp]` can get it.
-    "mcp>=1.30,<2.4",
+    "mcp>=1.30,<2.5",
 ]
 scheduler = [
     "apscheduler>=3.10",
